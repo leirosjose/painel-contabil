@@ -135,20 +135,7 @@ a que o `compose` baixa.
 - **Versões congeladas:** `requirements-lock.txt` fixa até as dependências
   transitivas.
 
-## Desenvolvido com IA generativa
-
-A arquitetura, as regras de negócio e a validação contra a contabilidade real
-são minhas. Elas vêm do sistema que construí e opero para um escritório que
-usa o Domínio.
-
-A implementação foi feita com ferramentas de inteligência artificial
-generativa, sob minha direção:
-
-- **Antes de alterar código:** investigação somente leitura;
-- **Mudanças:** planos com critérios de aceite e testes escritos antes do
-  código;
-- **Revisão:** comparação de AST para provar que a limpeza de comentários não
-  mudou lógica.
+## Sobre esta versão pública
 
 Este repositório público foi extraído do sistema privado:
 
